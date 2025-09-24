@@ -1,0 +1,29 @@
+Links para baixar as imagens do Trabalho 3 (salve cada uma na pasta 'imagens/' com o nome indicado):
+
+Filmes:
+1. Inception - filme1.jpg
+   https://m.media-amazon.com/images/I/51Z0WWpJQRL._AC_.jpg
+2. Interstellar - filme2.jpg
+   https://m.media-amazon.com/images/I/71y7p9z4n+L._AC_SY679_.jpg
+3. O Senhor dos Anéis - filme3.jpg
+   https://m.media-amazon.com/images/I/81tEgsxpNZL._AC_SY679_.jpg
+4. Matrix - filme4.jpg
+   https://m.media-amazon.com/images/I/51vpnbwFHrL._AC_.jpg
+5. Clube da Luta - filme5.jpg
+   https://m.media-amazon.com/images/I/51v5ZpFyaFL._AC_.jpg
+
+Séries:
+1. Stranger Things - serie1.jpg
+   https://m.media-amazon.com/images/I/81c9UDT7JgL._AC_SY679_.jpg
+2. Breaking Bad - serie2.jpg
+   https://m.media-amazon.com/images/I/81vy6b4fbNL._AC_SY679_.jpg
+3. The Crown - serie3.jpg
+   https://m.media-amazon.com/images/I/71bYyXzZxUL._AC_SY679_.jpg
+
+Documentários:
+1. Our Planet - doc1.jpg
+   https://m.media-amazon.com/images/I/91p07t2oPvL._AC_SY679_.jpg
+2. The Social Dilemma - doc2.jpg
+   https://m.media-amazon.com/images/I/81vvX6A6SLL._AC_SY679_.jpg
+3. Cosmos - doc3.jpg
+   https://m.media-amazon.com/images/I/71xO0jzKczL._AC_SY679_.jpg

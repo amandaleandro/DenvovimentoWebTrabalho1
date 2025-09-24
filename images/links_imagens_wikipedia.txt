@@ -1,0 +1,30 @@
+Links confirmados da Wikipédia para baixar os pôsteres.
+Abra no navegador, salve cada imagem na pasta 'imagens/' e renomeie conforme indicado.
+
+🎬 Filmes
+1. Inception - filme1.jpg
+   https://upload.wikimedia.org/wikipedia/en/7/7e/Inception_ver3.jpg
+2. Interstellar - filme2.jpg
+   https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg
+3. O Senhor dos Anéis - filme3.jpg
+   https://upload.wikimedia.org/wikipedia/en/8/87/Ringstrilogyposter.jpg
+4. Matrix - filme4.jpg
+   https://upload.wikimedia.org/wikipedia/en/c/c1/The_Matrix_Poster.jpg
+5. Clube da Luta - filme5.jpg
+   https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg
+
+📺 Séries
+1. Stranger Things - serie1.jpg
+   https://upload.wikimedia.org/wikipedia/en/f/f7/Stranger_Things_season_1.jpg
+2. Breaking Bad - serie2.jpg
+   https://upload.wikimedia.org/wikipedia/en/6/61/Breaking_Bad_title_card.png
+3. The Crown - serie3.jpg
+   https://upload.wikimedia.org/wikipedia/en/f/fd/The_Crown_season_1.png
+
+🎥 Documentários
+1. Our Planet - doc1.jpg
+   https://upload.wikimedia.org/wikipedia/en/1/1b/Our_Planet.png
+2. The Social Dilemma - doc2.jpg
+   https://upload.wikimedia.org/wikipedia/en/e/e6/The_Social_Dilemma.png
+3. Cosmos: A Spacetime Odyssey - doc3.jpg
+   https://upload.wikimedia.org/wikipedia/en/7/71/Cosmos_A_Spacetime_Odyssey.jpg
